@@ -1,17 +1,24 @@
 # Andrija Čuljković
 
-I study Computer Science at the University of Niš in Serbia. I build small web applications and C++ programs. I’m interested in how data moves from a form to a database and how to test what happens when a user enters something unexpected.
+[Portfolio in English](https://andrija-culjkovic.github.io/) · [Portfolio na srpskom](https://andrija-culjkovic.github.io/sr.html) · [LinkedIn](https://www.linkedin.com/in/andrija-culjkovic-163b282a0/)
 
-## Selected projects
+I study Computer Science at the University of Niš. I build web applications and test how they handle unexpected data, from product names that appear twice to responses that arrive out of order.
 
-| Project | What to look at | Tools |
-| --- | --- | --- |
-| [Car parts shop](https://github.com/andrija-culjkovic/Introduction-to-Databases-Project) | Select a car model, filter parts by price and category, and manage a session-based cart. | PHP, MySQL |
-| [Atelje Čuljković](https://github.com/andrija-culjkovic/FirstWebExam) | Try the mobile navigation, responsive gallery and local form validation. | HTML, CSS, JavaScript |
-| [Luhn Validator](https://github.com/andrija-culjkovic/LuhnValidator) | Check a number using the Luhn checksum. | C++ |
+I'm looking for a **junior role or paid internship** in QA, web development or technical support. I'm based in Leskovac and open to work in Niš or remotely from Serbia.
 
-## Work and contact
+## Why did one set of brakes have two prices?
 
-I’m looking for junior opportunities or paid internships in software development, QA and technical support. I’m open to remote work from Serbia and local opportunities in Leskovac and Niš.
+In my car parts catalogue, two vehicles had parts with the same name. Joining on that name alone gave a Nissan 370Z the Mitsubishi's €3,500 price as well as its own €2,600 price. A local SQLite model reproduced five incorrect matches across 140 sample rows.
 
-Serbian (native) · English (Cambridge B2 First) · [LinkedIn](https://www.linkedin.com/in/andrija-culjkovic-163b282a0/)
+[Try the interactive example](https://andrija-culjkovic.github.io/#case) · [Read the SQL defect report and retest plan](https://github.com/andrija-culjkovic/qa-portfolio/tree/main/shop)
+
+## Selected work
+
+| Project | What to explore |
+| --- | --- |
+| [QA portfolio](https://github.com/andrija-culjkovic/qa-portfolio) | Reproduce local checks, read the test logs and compare expected with actual results. The repository separates executed checks from planned browser and Postman runs. |
+| [Aftermarket](https://github.com/andrija-culjkovic/Introduction-to-Databases-Project) | Browse compatible parts by vehicle, combine price and category filters, and manage a session cart with PHP, MySQL and JavaScript. |
+| [Atelje Čuljković](https://github.com/andrija-culjkovic/FirstWebExam) | Explore responsive navigation, a gallery and client-side form validation in HTML, CSS and vanilla JavaScript. |
+| [Portfolio source](https://github.com/andrija-culjkovic/andrija-culjkovic.github.io) | Switch languages while keeping the selected vehicle and query state in a small JavaScript demo. |
+
+**Languages** · Serbian (native) and English (Cambridge B2 First)
